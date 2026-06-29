@@ -1,0 +1,112 @@
+
+
+@keyframes rot {
+    0%{
+        rotate: 0deg;
+        
+    }
+    100%{
+        rotate: 360deg;
+
+    }
+}
+
+
+html{
+       margin: 0;
+    padding: 0;
+    border: 0;
+
+    
+}
+
+
+body{
+    background-image: url('bg.gif');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover ;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    scrollbar-color: rgba(0, 255, 191, 0.5);
+    padding-top: 20vh;
+    color: antiquewhite;
+    font-weight: bolder;
+    font-size: xx-large;
+    font-family: Cambria;
+    timeline-scope: --bdyscrl;
+    
+}
+
+.left{
+    display: flex;
+    align-items: center;
+}
+
+
+.end{
+    display: flex;
+    align-items: center;
+    position:fixed;
+    height: 100px;
+    right: 0;
+    margin-right: 3vw;
+}
+
+
+
+
+button{
+    cursor: pointer;
+    background: #0266b89c;
+    border: solid 2px rgb(105, 148, 214);
+    border-radius: 5px;
+    padding: 3px;
+    margin: 10px;
+    
+}
+
+
+.end button{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    font-size: x-large;
+    color: rgb(105, 148, 214);
+}
+
+
+footer{
+    background: #000000a9;
+    margin-bottom: 0;
+    top: 90vh;
+    /* height: 10vh; */
+}
+
+.cont{
+    overflow-y: auto;
+    height: 70vh;
+    scroll-timeline-name: --bdyscrl;
+
+}
+
+#logo{
+    animation: rot linear forwards;
+    animation-timeline: --bdyscrl;
+}
+
+#nav{
+    background: #0000006e;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    width: 100vw;
+    display: flex;
+    position: fixed;
+    top: 0;
+    align-content: center;
+
+}
